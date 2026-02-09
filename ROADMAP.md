@@ -27,10 +27,10 @@
 
 ## Giai đoạn 4: Deployment (Render)
 
-* [ ] Đẩy code lên GitHub (Private Repository).
-* [ ] Kết nối Render với GitHub.
-* [ ] Cấu hình biến môi trường (Environment Variables) trên Render.
-* [ ] Deploy và tận hưởng.
+* [X] Đẩy code lên GitHub (Private Repository).
+* [X] Kết nối Render với GitHub.
+* [X] Cấu hình biến môi trường (Environment Variables) trên Render.
+* [X] Deploy và tận hưởng.
 
 ---
 
