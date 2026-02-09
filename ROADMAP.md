@@ -11,9 +11,9 @@
 
 ## Giai đoạn 2: Bộ não của Bot (Core)
 
-* [ ] Viết `src/index.js`: Khởi tạo Client, đăng nhập Bot.
-* [ ] Thiết lập  **Command Handler** : Giúp tự động đọc các file lệnh trong thư mục `commands` (thay vì viết hết vào một file).
-* [ ] Thiết lập  **Event Handler** : Quản lý các sự kiện (khi bot online, khi có tin nhắn đến).
+* [X] Viết `src/index.js`: Khởi tạo Client, đăng nhập Bot.
+* [X] Thiết lập  **Command Handler** : Giúp tự động đọc các file lệnh trong thư mục `commands` (thay vì viết hết vào một file).
+* [X] Thiết lập  **Event Handler** : Quản lý các sự kiện (khi bot online, khi có tin nhắn đến).
 
 ## Giai đoạn 3: Phát triển Tính năng (Feature Implementation)
 
