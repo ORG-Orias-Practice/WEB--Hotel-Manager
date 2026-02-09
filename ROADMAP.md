@@ -19,11 +19,11 @@
 
 *Sau khi Core chạy ổn, ta sẽ code từng file lệnh nhỏ:*
 
-* [ ] **Nhóm System:** Lệnh `/ping`, `/help`.
-* [ ] **Nhóm Moderation:** Lệnh `/kick`, `/ban`, `/clear`, `/timeout`.
-* [ ] **Nhóm Utility:** Lệnh `/userinfo`, `/avatar`.
-* [ ] **Nhóm Fun:** Lệnh `/dice`, `/coinflip`.
-* [ ] **Sự kiện:** Tự động chào mừng thành viên mới (GuildMemberAdd).
+* [X] **Nhóm System:** Lệnh `/ping`, `/help`.
+* [X] **Nhóm Moderation:** Lệnh `/kick`, `/ban`, `/clear`, `/timeout`.
+* [X] **Nhóm Utility:** Lệnh `/userinfo`, `/avatar`.
+* [X] **Nhóm Fun:** Lệnh `/dice`, `/coinflip`.
+* [X] **Sự kiện:** Tự động chào mừng thành viên mới (GuildMemberAdd).
 
 ## Giai đoạn 4: Deployment (Render)
 
